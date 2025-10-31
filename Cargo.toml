@@ -1,0 +1,33 @@
+[package]
+name = "seer"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+# 错误处理
+eyre = "0.6"
+color-eyre = "0.6"
+
+# 数据处理
+polars = { version = "0.51", features = ["lazy", "csv", "parquet", "dtype-datetime"] }
+ndarray = "0.16"
+
+# 机器学习
+linfa = "0.8"
+linfa-trees = "0.8"  # 决策树/随机森林
+linfa-logistic = "0.8"
+linfa-preprocessing = "0.8"
+
+# HTTP & 序列化
+reqwest = { version = "0.12", features = ["json", "blocking"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+
+# 实用工具
+chrono = "0.4"
+tokio = { version = "1", features = ["full"] }
+tracing = "0.1"
+tracing-subscriber = "0.3"
+
+# 统计计算
+statrs = "0.18"
